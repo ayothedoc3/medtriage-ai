@@ -1,0 +1,7 @@
+{
+  "name": "MedTriage AI",
+  "description": "A clinical decision support system that leverages AI to assist healthcare professionals in patient triage. Enter patient symptoms and vitals to receive an AI-generated triage level, reasoning, and suggested next steps.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
